@@ -1,5 +1,3 @@
-## Firewall Support
-
 ### WatchGuard (source only)
 
 * Addresses
