@@ -14,8 +14,8 @@ data - dump parsed dictionary data to stdout
 
 ### source_type
 source firewall type  
-see [https://github.com/glennake/OpenFireVert/wiki/Firewall-Support](Firewall Support) for supported options  
+see [Firewall Support](https://github.com/glennake/OpenFireVert/wiki/Firewall-Support) for supported options  
 
 ### destination_type
 destination firewall type  
-see [https://github.com/glennake/OpenFireVert/wiki/Firewall-Support](Firewall Support) for supported options  
+see [Firewall Support](https://github.com/glennake/OpenFireVert/wiki/Firewall-Support) for supported options  
