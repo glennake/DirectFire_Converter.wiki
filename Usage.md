@@ -1,11 +1,11 @@
 # Usage
 
-`python3 convert.py <source_config> <output_mode> <source_type> <destination_type>`
+`python3 convert.py <input_file> <output_mode> <source_type> <destination_type>`
 
 ## Parameters
 
-### source_config
-Description: full path to configuration file (/full/path/to/config)
+### input_file
+Description: full path to input configuration file (/full/path/to/config)
 
 ### output_mode
 Description: generated data output mode - [config|data]  
