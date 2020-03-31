@@ -13,9 +13,9 @@ config - output as configuration to stdout
 data - parsed dictionary data dump to stdout  
 
 ### source_type
-Description: source firewall type  
-_See [Firewall Support](https://github.com/glennake/OpenFireVert/wiki/Firewall-Support) for supported options._
+Description: source firewall type - [watchguard]  
+_See [Firewall Support](https://github.com/glennake/OpenFireVert/wiki/Firewall-Support) for full list of supported options._
 
 ### destination_type
-Description: destination firewall type  
-_See [Firewall Support](https://github.com/glennake/OpenFireVert/wiki/Firewall-Support) for supported options._
+Description: destination firewall type - [fortigate]  
+_See [Firewall Support](https://github.com/glennake/OpenFireVert/wiki/Firewall-Support) for list of supported options._
