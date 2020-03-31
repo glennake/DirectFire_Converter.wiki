@@ -1,3 +1,12 @@
+### Cisco ASA - post 8.3 (destination only)
+
+Supported Elements:
+
+* Addresses
+* Address Groups
+* Services
+* Service Groups
+
 ### Cisco ASA - pre 8.3 (source only)
 
 * Addresses
