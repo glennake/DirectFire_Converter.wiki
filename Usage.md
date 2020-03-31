@@ -5,17 +5,17 @@
 ## Parameters
 
 ### source_config
-full path to configuration file (/full/path/to/config)
+Description: full path to configuration file (/full/path/to/config)
 
 ### output_mode
-config | data  
+Description: generated data output mode - [config|data]  
 config - output as configuration to stdout  
-data - dump parsed dictionary data to stdout  
+data - parsed dictionary data dump to stdout  
 
 ### source_type
-source firewall type  
-see [Firewall Support](https://github.com/glennake/OpenFireVert/wiki/Firewall-Support) for supported options  
+Description: source firewall type  
+_See [Firewall Support](https://github.com/glennake/OpenFireVert/wiki/Firewall-Support) for supported options._
 
 ### destination_type
-destination firewall type  
-see [Firewall Support](https://github.com/glennake/OpenFireVert/wiki/Firewall-Support) for supported options  
+Description: destination firewall type  
+_See [Firewall Support](https://github.com/glennake/OpenFireVert/wiki/Firewall-Support) for supported options._
