@@ -2,7 +2,6 @@
 
 this is the structure that should be used when developing modules. Not all of these values will be valid for all firewall types, in that instance those values that are not valid should be left blank.
 
-`
 {  
   "system": {  
     "domain": "",  
@@ -141,4 +140,3 @@ this is the structure that should be used when developing modules. Not all of th
     }  
   }  
 }  
-`
