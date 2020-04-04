@@ -1,6 +1,6 @@
-### Data Structure used in Parsers and Generators
+### Data Structure for Parsers and Generators
 
-this is the structure that should be used when developing modules. Not all of these values will be valid for all firewall types, in that instance those values that are not valid should be left blank.
+This is the structure that should be used when developing modules. Not all of these values will be valid for all firewall types, in that instance those values that are not valid should be left blank.
 
     {  
       "system": {  
@@ -140,4 +140,3 @@ this is the structure that should be used when developing modules. Not all of th
         }  
       }  
     }  
-    
