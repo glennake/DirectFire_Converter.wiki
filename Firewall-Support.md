@@ -1,33 +1,50 @@
-### Cisco ASA - post 8.3 (destination only)
+## Cisco ASA - post 8.3
 
-Supported Elements:
+### Source Support
+  
+None  
+  
+### Destination Support
 
-* Addresses
-* Address Groups
-* Services
+* Network Objects
+* Network Groups
+* Service Objects
 * Service Groups
 
-### Cisco ASA - pre 8.3 (source only)
+## Cisco ASA - pre 8.3
 
-* Addresses
-* Address Groups
-* Services
+### Source Support
+
+* Network Objects
+* Network Groups
+* Service Objects
 * Service Groups
-* Policies
+* Firewall Policies
 
-### FortiGate (destination only)
+### Destination Support
 
-Supported Elements:
+None
 
-* Addresses
-* Address Groups
-* Services
+## FortiGate
+
+### Source Support
+
+* Network Objects
+* Network Groups
+
+### Destination Support
+
+* Network Objects
+* Network Groups
+* Service Objects
 * Service Groups
 
-### WatchGuard (source only)
+## WatchGuard
 
-* Addresses
-* Address Groups
-* Services
+### Source Support
+
+* Network Objects
+* Network Groups
+* Service Objects
 * Service Groups
-* Policies
+* Firewall Policies
