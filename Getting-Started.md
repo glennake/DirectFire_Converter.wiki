@@ -1,3 +1,17 @@
+# Install
+
+Clone the Git repository to your local machine:  
+
+`git clone https://github.com/glennake/OpenFireVert.git`
+
+Change directory to the clone repository:
+
+`cd OpenFireVert`
+
+Install the required Python modules using Pip:
+
+`pip3 install -r requirements.txt`
+
 # Usage
 
 `python3 convert.py <input_file> <output_mode> <source_type> <destination_type>`
