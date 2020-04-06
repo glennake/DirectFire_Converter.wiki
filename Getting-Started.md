@@ -1,4 +1,4 @@
-# Install (Linux and Mac OS)
+# Install (Linux and Mac OSX)
 
 1. Access the terminal of your Linux or Mac OSX machine.
 
@@ -29,9 +29,9 @@ config - output as configuration to stdout
 data - parsed dictionary data dump to stdout  
 
 ### source_type
-Description: source firewall type - [watchguard]  
+Description: source firewall type - [ciscoasa_pre83|fortigate|watchguard]  
 _See [Firewall Support](https://github.com/glennake/OpenFireVert/wiki/Firewall-Support) for full list of supported options._
 
 ### destination_type
-Description: destination firewall type - [fortigate]  
+Description: destination firewall type - [ciscoasa|fortigate]  
 _See [Firewall Support](https://github.com/glennake/OpenFireVert/wiki/Firewall-Support) for list of supported options._
