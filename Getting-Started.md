@@ -1,14 +1,16 @@
-# Install
+# Install (Linux and Mac OS)
 
-Clone the Git repository to your local machine:  
+1. Access the terminal of your Linux or Mac OSX machine.
+
+2. Clone the Git repository to your local machine:  
 
 `git clone https://github.com/glennake/OpenFireVert.git`
 
-Change directory to the clone repository:
+3. Change directory to the cloned repository:
 
 `cd OpenFireVert`
 
-Install the required Python modules using Pip:
+4. Install the required modules using Pip for Python3:
 
 `pip3 install -r requirements.txt`
 
