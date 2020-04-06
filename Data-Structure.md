@@ -73,6 +73,13 @@ This is the structure that should be used when developing modules. Not all of th
           "type": ""  
         }  
       },  
+      "network6_groups": {  
+        "name": {  
+          "description": "",  
+          "members": [],  
+          "type": ""  
+        }  
+      },  
       "service_objects": {  
         "name": {  
           "description": "",  
