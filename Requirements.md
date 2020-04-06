@@ -5,4 +5,3 @@
 **Python Modules**
 
  * colorama
- * netaddr
