@@ -6,6 +6,9 @@ None
   
 ### Destination Support
 
+* Host Name
+* Domain Name
+* Static Routes
 * Network Objects
 * Network Groups
 * Service Objects
@@ -29,22 +32,46 @@ None
 
 ### Source Support
 
+* Host Name
+* Static Routes
 * Network Objects
 * Network Groups
 
 ### Destination Support
 
+* Host Name
+* Domain Name
+* Static Routes
 * Network Objects
 * Network Groups
 * Service Objects
 * Service Groups
+
+## Juniper SRX (JunOS)
+
+### Source Support
+
+* Host Name
+* Static Routes
+* Network Objects
+
+### Destination Support
+
+None
 
 ## WatchGuard
 
 ### Source Support
 
+* Host Name
+* Domain Name
+* Static Routes
 * Network Objects
 * Network Groups
 * Service Objects
 * Service Groups
 * Firewall Policies
+
+### Destination Support
+
+None
