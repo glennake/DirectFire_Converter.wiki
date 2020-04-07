@@ -54,6 +54,7 @@ None
 * Host Name
 * Static Routes
 * Network Objects
+* Network Groups
 
 ### Destination Support
 
