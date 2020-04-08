@@ -83,8 +83,9 @@ This is the structure that should be used when developing modules. Not all of th
       "service_objects": {  
         "name": {  
           "description": "",  
-          "port": "",  
+          "destination_port": "",  
           "protocol": "",  
+          "source_port": "",  
           "type": ""  
         }  
       },  
