@@ -116,6 +116,7 @@ This is the structure that should be used when developing modules. Not all of th
           "name": "",  
           "nat": "",  
           "nat_src_address": "",  
+          "policy_set": "",  
           "protocol": "",  
           "schedule": "",  
           "src_address": "",  
