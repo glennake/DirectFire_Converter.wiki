@@ -20,7 +20,8 @@ This is the structure that should be used when developing modules. Not all of th
           ],  
           "physical_interfaces": [],  
           "type": "",  
-          "vlan": ""  
+          "vlan_id": "",  
+          "vlan_name": ""  
         }  
       },  
       "zones": {  
