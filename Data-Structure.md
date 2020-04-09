@@ -10,8 +10,8 @@ This is the structure that should be used when developing modules. Not all of th
       "interfaces": {  
         "name": {  
           "enabled": "",  
+          "base_interface": "",  
           "description": "",  
-          "interface": "",  
           "ip_address": "",  
           "mask": "",  
           "type": "",  
