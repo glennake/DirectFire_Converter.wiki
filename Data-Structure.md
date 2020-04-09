@@ -12,8 +12,12 @@ This is the structure that should be used when developing modules. Not all of th
           "enabled": "",  
           "base_interface": "",  
           "description": "",  
-          "ip_address": "",  
-          "mask": "",  
+          "ip_config": {  
+            "1": {  
+              "ip_address": "",  
+              "mask": "",  
+            }
+          }
           "members": [],  
           "type": "",  
           "vlan": ""  
