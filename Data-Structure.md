@@ -14,6 +14,7 @@ This is the structure that should be used when developing modules. Not all of th
           "description": "",  
           "ip_address": "",  
           "mask": "",  
+          "members": [],  
           "type": "",  
           "vlan": ""  
         }  
