@@ -15,7 +15,7 @@ This is the structure that should be used when developing modules. Not all of th
             {  
               "ip_address": "",  
               "mask": "",  
-              "type": "primary",  
+              "type": "",  
             }  
           ],  
           "physical_interfaces": [],  
