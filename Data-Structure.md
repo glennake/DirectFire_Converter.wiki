@@ -121,7 +121,7 @@ This is the structure that should be used when developing modules. Not all of th
           "src_interface": [],  
           "src_service": [],  
           "type": "",  
-          "users": ""  
+          "users": []  
         }  
       },  
       "nat": {  
