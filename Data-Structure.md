@@ -18,6 +18,7 @@ This is the structure that should be used when developing modules. Not all of th
               "type": "",  
             }  
           ],  
+          "mtu": "",  
           "physical_interfaces": [],  
           "type": "",  
           "vlan_id": "",  
