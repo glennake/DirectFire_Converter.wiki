@@ -112,29 +112,73 @@ This is the structure that should be used when developing modules. Not all of th
       },  
       "mapping_objects": {  
         "name": {  
-          "addresses": [],  
-          "interfaces": [],  
-          "services": []  
+          "addresses": [  
+            {  
+              "name": "",  
+              "type": ""  
+            }  
+          ],  
+          "interfaces": [  
+            {  
+              "name": "",  
+              "type": ""  
+            }  
+          ],  
+          "services": [  
+            {  
+              "name": "",  
+              "type": ""  
+            }  
+          ],  
         }  
       },  
       "policies": {  
         "1": {  
           "action": "",  
           "description": "",  
-          "dst_addresses": [],  
-          "dst_interfaces": [],  
-          "dst_services": [],  
+          "dst_addresses": [  
+            {  
+              "name": "",  
+              "type": ""  
+            }  
+          ],  
+          "dst_interfaces": [  
+            {  
+              "name": "",  
+              "type": ""  
+            }  
+          ],  
+          "dst_services": [  
+            {  
+              "name": "",  
+              "type": ""  
+            }  
+          ],  
           "enabled": "",  
           "logging": "",  
           "name": "",  
           "nat": "",  
-          "nat_src_address": "",  
           "policy_set": "",  
           "protocol": "",  
           "schedule": "",  
-          "src_addresses": [],  
-          "src_interfaces": [],  
-          "src_services": [],  
+          "src_addresses": [  
+            {  
+              "name": "",  
+              "type": ""  
+            }  
+          ],  
+          "src_interfaces": [  
+            {  
+              "name": "",  
+              "type": ""  
+            }  
+          ],  
+          "src_services": [  
+            {  
+              "name": "",  
+              "type": ""  
+            }  
+          ],  
           "type": "",  
           "users": []  
         }  
