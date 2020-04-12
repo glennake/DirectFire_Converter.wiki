@@ -142,26 +142,68 @@ This is the structure that should be used when developing modules. Not all of th
       "nat": {  
         "1": {  
           "description": "",  
-          "dst_address_original": "",  
-          "dst_address_original_type": "",  
-          "dst_address_translated": "",  
-          "dst_address_translated_type": "",  
-          "dst_interface": "",  
-          "dst_service_original": "",  
-          "dst_service_original_type": "",  
-          "dst_service_translated": "",  
-          "dst_service_translated_type": "",  
+          "dst_addresses_original": [  
+            {  
+              "name": "",  
+              "type": ""  
+            }  
+          ],  
+          "dst_addresses_translated": [  
+            {  
+              "name": "",  
+              "type": ""  
+            }  
+          ],  
+          "dst_interfaces": [  
+            {  
+              "name": "",  
+              "type": ""  
+            }  
+          ],  
+          "dst_services_original": [  
+            {  
+              "name": "",  
+              "type": ""  
+            }  
+          ],  
+          "dst_services_translated": [  
+            {  
+              "name": "",  
+              "type": ""  
+            }  
+          ],  
           "enabled": "",  
           "name": "",  
-          "src_address_original": "",  
-          "src_address_original_type": "",  
-          "src_address_translated": "",  
-          "src_address_translated_type": "",  
-          "src_interface": "",  
-          "src_service_original": "",  
-          "src_service_original_type": "",  
-          "src_service_translated": "",  
-          "src_service_translated_type": "",  
+          "src_addresses_original": [  
+            {  
+              "name": "",  
+              "type": ""  
+            }  
+          ],  
+          "src_addresses_translated": [  
+            {  
+              "name": "",  
+              "type": ""  
+            }  
+          ],  
+          "src_interfaces": [  
+            {  
+              "name": "",  
+              "type": ""  
+            }  
+          ],  
+          "src_services_original": [  
+            {  
+              "name": "",  
+              "type": ""  
+            }  
+          ],  
+          "src_services_translated": [  
+            {  
+              "name": "",  
+              "type": ""  
+            }  
+          ],  
           "type": ""  
         }  
       }  
