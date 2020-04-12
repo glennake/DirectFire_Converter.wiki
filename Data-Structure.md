@@ -110,24 +110,31 @@ This is the structure that should be used when developing modules. Not all of th
           "type": ""  
         }  
       },  
+      "mapping_objects": {  
+        "name": {  
+          "addresses": [],  
+          "interfaces": [],  
+          "services": []  
+        }  
+      },  
       "policies": {  
         "1": {  
           "action": "",  
           "description": "",  
-          "dst_address": [],  
-          "dst_interface": [],  
-          "dst_service": [],  
+          "dst_addresses": [],  
+          "dst_interfaces": [],  
+          "dst_services": [],  
           "enabled": "",  
           "logging": "",  
           "name": "",  
           "nat": "",  
           "nat_src_address": "",  
           "policy_set": "",  
-          "protocol": [],  
+          "protocol": "",  
           "schedule": "",  
-          "src_address": [],  
-          "src_interface": [],  
-          "src_service": [],  
+          "src_addresses": [],  
+          "src_interfaces": [],  
+          "src_services": [],  
           "type": "",  
           "users": []  
         }  
