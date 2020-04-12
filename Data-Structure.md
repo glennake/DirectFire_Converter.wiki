@@ -11,7 +11,14 @@ This is the structure that should be used when developing modules. Not all of th
         "name": {  
           "enabled": "",  
           "description": "",  
-          "ip_config": [  
+          "ipv4_config": [  
+            {  
+              "ip_address": "",  
+              "mask": "",  
+              "type": "",  
+            }  
+          ],  
+          "ipv6_config": [  
             {  
               "ip_address": "",  
               "mask": "",  
