@@ -178,7 +178,8 @@ This is the structure that should be used when developing modules. Not all of th
             }  
           ],  
           "type": "",  
-          "users": []  
+          "users_excluded": [],  
+          "users_included": []  
         }  
       },  
       "nat": {  
