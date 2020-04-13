@@ -20,30 +20,24 @@
   
 **Usage:**  
   
-convert.py [-h] -c /full/path/to/config -o {config,data} -s {ciscoasa_pre83,fortigate,watchguard} [-d {ciscoasa,fortigate}]  
+convert.py [-h] -c <file_path> -s <source_type> -d <destination_type>  
   
 **Parameters:**  
   
   -h, --help, show help  
-  -c CONFIG, --config CONFIG, /full/path/to/config  
-  -o {config,data}, --output {config,data}, output mode  
-  -s {ciscoasa_pre83,fortigate,watchguard}, --source {ciscoasa_pre83,fortigate,watchguard}, source format  
-  -d {ciscoasa,fortigate}, --destination {ciscoasa,fortigate}, destination format  
+  -c, --config /full/path/to/config, source configuration file / folder  
+  -s, --source {ciscoasa_pre83, fortigate, juniperxrx, watchguard}, source type  
+  -d, --destination {ciscoasa, data, fortigate}, destination type  
 
 ## Parameters
 
 ### config (-c, --config)  
 Description: full path to input configuration file or folder (/full/path/to/config)  
   
-### output (-o, --output)  
-Description: generated data output mode  
-config - output as configuration to stdout  
-data - parsed dictionary data dump to stdout  
-  
 ### source (-s, --source)  
-Description: source firewall type  
+Description: source type  
 _See [Firewall Support](https://github.com/glennake/OpenFireVert/wiki/Firewall-Support) for full list of supported options._  
   
 ### destination (-d, --destination)
-Description: destination firewall type  
+Description: destination type  
 _See [Firewall Support](https://github.com/glennake/OpenFireVert/wiki/Firewall-Support) for list of supported options._  
