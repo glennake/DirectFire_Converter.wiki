@@ -15,14 +15,12 @@ This is the structure that should be used when developing modules. Not all of th
             {  
               "ip_address": "",  
               "mask": "",  
-              "type": "",  
             }  
           ],  
           "ipv6_config": [  
             {  
               "ip_address": "",  
               "mask": "",  
-              "type": "",  
             }  
           ],  
           "mtu": "",  
