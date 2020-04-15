@@ -38,8 +38,8 @@ This is the structure that should be used when developing modules. Not all of th
           "members": []  
         }  
       },  
-      "routes": {  
-        "1": {  
+      "routes": [  
+        {  
           "description": "",  
           "distance": "",  
           "gateway": "",  
@@ -49,9 +49,9 @@ This is the structure that should be used when developing modules. Not all of th
           "source": "",  
           "type": ""  
         }  
-      },  
-      "routes6": {  
-        "1": {  
+      ],  
+      "routes6": [  
+        {  
           "description": "",  
           "distance": "",  
           "gateway": "",  
@@ -61,7 +61,7 @@ This is the structure that should be used when developing modules. Not all of th
           "source": "",  
           "type": ""  
         }  
-      },  
+      ],  
       "network_objects": {  
         "name": {  
           "description": "",  
@@ -95,9 +95,9 @@ This is the structure that should be used when developing modules. Not all of th
       "service_objects": {  
         "name": {  
           "description": "",  
-          "destination_port": "",  
+          "dst_port": "",  
           "protocol": "",  
-          "source_port": "",  
+          "src_port": "",  
           "type": ""  
         }  
       },  
@@ -130,8 +130,8 @@ This is the structure that should be used when developing modules. Not all of th
           ],  
         }  
       },  
-      "policies": {  
-        "1": {  
+      "policies": [  
+        {  
           "action": "",  
           "description": "",  
           "dst_addresses": [  
@@ -181,9 +181,9 @@ This is the structure that should be used when developing modules. Not all of th
           "users_excluded": [],  
           "users_included": []  
         }  
-      },  
-      "nat": {  
-        "1": {  
+      ],  
+      "nat": [  
+        {  
           "description": "",  
           "dst_addresses_original": [  
             {  
@@ -249,5 +249,5 @@ This is the structure that should be used when developing modules. Not all of th
           ],  
           "type": ""  
         }  
-      }  
+      ]  
     }  
