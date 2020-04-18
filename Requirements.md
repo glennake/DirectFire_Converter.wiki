@@ -7,4 +7,4 @@
  * colorama
 
 _You can install these using the Pip requirements file:_  
-_https://github.com/glennake/OpenFireVert/blob/master/requirements.txt_
+_https://github.com/glennake/DirectFire_Converter/blob/master/requirements.txt_
