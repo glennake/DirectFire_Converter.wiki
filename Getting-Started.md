@@ -4,11 +4,11 @@
 
 2. Clone the Git repository to your local machine:  
 
-`git clone https://github.com/glennake/OpenFireVert.git`
+`git clone https://github.com/glennake/DirectFire_Converter.git`
 
 3. Change directory to the cloned repository:
 
-`cd OpenFireVert`
+`cd DirectFire_Converter`
 
 4. Install the required modules using Pip for Python3:
 
@@ -16,11 +16,11 @@
 
 # Usage
 
-`python3 convert.py`  
+`python3 converter.py`  
   
 **Usage:**  
   
-convert.py [-h] -c <file_path> -s <source_type> -d <destination_type>  
+converter.py [-h] -c <file_path> -s <source_type> -d <destination_type>  
   
 **Parameters:**  
   
