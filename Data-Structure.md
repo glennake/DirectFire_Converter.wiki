@@ -46,7 +46,7 @@ This is the structure that should be used when developing modules. Not all of th
           "interface": "",  
           "mask": "",  
           "network": "",  
-          "source": "",  
+          "source": [],  
           "type": ""  
         }  
       ],  
@@ -58,7 +58,7 @@ This is the structure that should be used when developing modules. Not all of th
           "interface": "",  
           "mask": "",  
           "network": "",  
-          "source": "",  
+          "source": [],  
           "type": ""  
         }  
       ],  
