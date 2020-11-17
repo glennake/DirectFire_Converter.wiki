@@ -67,7 +67,8 @@ This is the structure that should be used when developing modules. Not all of th
           "description": "",  
           "mask": "",  
           "network": "",  
-          "type": ""  
+          "type": "",  
+          "interface": ""  
         }  
       },  
       "network6_objects": {  
@@ -75,7 +76,8 @@ This is the structure that should be used when developing modules. Not all of th
           "description": "",  
           "mask": "",  
           "network": "",  
-          "type": ""  
+          "type": "",  
+          "interface": ""  
         }  
       },  
       "network_groups": {  
