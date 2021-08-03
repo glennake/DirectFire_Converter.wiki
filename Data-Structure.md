@@ -47,7 +47,8 @@ This is the structure that should be used when developing modules. Not all of th
           "mask": "",  
           "network": "",  
           "source": [],  
-          "type": ""  
+          "type": "",  
+          "type": True/False,  
         }  
       ],  
       "routes6": [  
