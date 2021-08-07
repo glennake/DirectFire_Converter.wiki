@@ -36,6 +36,8 @@ None
 * Static Routes
 * Network Objects
 * Network Groups
+* Service Objects
+* Service Groups
 
 ### Destination Support
 
