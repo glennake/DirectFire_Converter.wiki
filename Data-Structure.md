@@ -93,14 +93,14 @@ This is the structure that should be used when developing modules. Not all of th
         "name": {  
           "description": "",  
           "members": [],  
-          "type": ""  
+          "type": "group"  
         }  
       },  
       "network6_groups": {  
         "name": {  
           "description": "",  
           "members": [],  
-          "type": ""  
+          "type": "group"  
         }  
       },  
       "service_objects": {  
@@ -122,7 +122,7 @@ This is the structure that should be used when developing modules. Not all of th
         "name": {  
           "description": "",  
           "members": [],  
-          "type": ""  
+          "type": "group"  
         }  
       },  
       "mapping_objects": {  
