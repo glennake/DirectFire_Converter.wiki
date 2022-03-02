@@ -40,21 +40,24 @@ This is the structure that should be used when developing modules. Not all of th
       },  
       "routes": [  
         {  
+          "blackhole": True/False,  
           "description": "",  
           "distance": "",  
+          "enabled": True/False,  
           "gateway": "",  
           "interface": "",  
           "mask": "",  
           "network": "",  
           "source": [],  
           "type": "",  
-          "type": True/False,  
         }  
       ],  
       "routes6": [  
         {  
+          "blackhole": True/False,  
           "description": "",  
           "distance": "",  
+          "enabled": True/False,  
           "gateway": "",  
           "interface": "",  
           "mask": "",  
