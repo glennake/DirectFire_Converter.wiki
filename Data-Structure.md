@@ -32,9 +32,9 @@ This is the structure that should be used when developing modules. Not all of th
       },  
       "zones": {  
         "name": {  
-          "enabled": "",  
-          "description": "",  
           "allow_intrazone": "",  
+          "description": "",  
+          "enabled": "",  
           "members": []  
         }  
       },  
