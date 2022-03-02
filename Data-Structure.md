@@ -9,7 +9,7 @@ This is the structure that should be used when developing modules. Not all of th
       },  
       "interfaces": {  
         "name": {  
-          "enabled": "",  
+          "enabled": True/False,  
           "description": "",  
           "ipv4_config": [  
             {  
@@ -34,7 +34,7 @@ This is the structure that should be used when developing modules. Not all of th
         "name": {  
           "allow_intrazone": "",  
           "description": "",  
-          "enabled": "",  
+          "enabled": True/False,  
           "members": []  
         }  
       },  
@@ -172,8 +172,8 @@ This is the structure that should be used when developing modules. Not all of th
               "type": ""  
             }  
           ],  
-          "enabled": "",  
-          "logging": "",  
+          "enabled": True/False,  
+          "logging": True/False,  
           "name": "",  
           "nat": "",  
           "policy_set": "",  
@@ -197,7 +197,7 @@ This is the structure that should be used when developing modules. Not all of th
               "type": ""  
             }  
           ],  
-          "type": "",  
+          "type": "policy",  
           "users_excluded": [],  
           "users_included": []  
         }  
@@ -235,7 +235,7 @@ This is the structure that should be used when developing modules. Not all of th
               "type": ""  
             }  
           ],  
-          "enabled": "",  
+          "enabled": True/False,  
           "name": "",  
           "src_addresses_original": [  
             {  
