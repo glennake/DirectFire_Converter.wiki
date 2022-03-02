@@ -118,6 +118,7 @@ This is the structure that should be used when developing modules. Not all of th
           "src_port": "",  
           "src_port_first": "",  
           "src_port_last": "",  
+          "timeout": "",  
           "type": "service/range"  
         }  
       },  
