@@ -66,18 +66,26 @@ This is the structure that should be used when developing modules. Not all of th
       "network_objects": {  
         "name": {  
           "description": "",  
+          "host": "",  
           "mask": "",  
           "network": "",  
-          "type": "",  
+          "address_first": "",  
+          "address_last": "",  
+          "fqdn": "",  
+          "type": "host/network/range/fqdn",  
           "interface": ""  
         }  
       },  
       "network6_objects": {  
         "name": {  
           "description": "",  
+          "host": "",  
           "mask": "",  
           "network": "",  
-          "type": "",  
+          "address_first": "",  
+          "address_last": "",  
+          "fqdn": "",  
+          "type": "host/network/range/fqdn",  
           "interface": ""  
         }  
       },  
