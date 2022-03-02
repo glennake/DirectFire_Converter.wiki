@@ -109,15 +109,11 @@ This is the structure that should be used when developing modules. Not all of th
       "service_objects": {  
         "name": {  
           "description": "",  
-          "dst_port_first": "",  
-          "dst_port_last": "",  
-          "dst_port": "",  
+          "dst_ports": ["80", "443", "8080-8081"],  
           "icmp_code": "",  
           "icmp_type": "",  
-          "protocol": "",  
-          "src_port": "",  
-          "src_port_first": "",  
-          "src_port_last": "",  
+          "protocols": ["6", "17"], # ANY: 0, ICMP: 1, TCP: 6, UDP: 17  
+          "src_ports": ["1-65535"],  
           "timeout": "",  
           "type": "service/range"  
         }  
