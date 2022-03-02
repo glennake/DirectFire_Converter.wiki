@@ -65,28 +65,28 @@ This is the structure that should be used when developing modules. Not all of th
       ],  
       "network_objects": {  
         "name": {  
-          "description": "",  
-          "host": "",  
-          "mask": "",  
-          "network": "",  
           "address_first": "",  
           "address_last": "",  
+          "description": "",  
           "fqdn": "",  
-          "type": "host/network/range/fqdn",  
+          "host": "",  
           "interface": ""  
+          "mask": "",  
+          "network": "",  
+          "type": "host/network/range/fqdn",  
         }  
       },  
       "network6_objects": {  
         "name": {  
-          "description": "",  
-          "host": "",  
-          "mask": "",  
-          "network": "",  
           "address_first": "",  
           "address_last": "",  
+          "description": "",  
           "fqdn": "",  
-          "type": "host/network/range/fqdn",  
+          "host": "",  
           "interface": ""  
+          "mask": "",  
+          "network": "",  
+          "type": "host/network/range/fqdn",  
         }  
       },  
       "network_groups": {  
@@ -106,10 +106,16 @@ This is the structure that should be used when developing modules. Not all of th
       "service_objects": {  
         "name": {  
           "description": "",  
+          "dst_port_first": "",  
+          "dst_port_last": "",  
           "dst_port": "",  
+          "icmp_code": "",  
+          "icmp_type": "",  
           "protocol": "",  
           "src_port": "",  
-          "type": ""  
+          "src_port_first": "",  
+          "src_port_last": "",  
+          "type": "service/range"  
         }  
       },  
       "service_groups": {  
