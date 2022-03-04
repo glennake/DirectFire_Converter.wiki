@@ -63,6 +63,19 @@ None
 
 None
 
+## Juniper Netscreen / SSG (ScreenOS)
+
+### Source Support
+
+* Host Name
+* Domain Name
+* Interfaces (partial)
+* Zones
+
+### Destination Support
+
+None
+
 ## WatchGuard
 
 ### Source Support
