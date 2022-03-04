@@ -63,7 +63,7 @@ None
 
 None
 
-## Juniper Netscreen / SSG (ScreenOS)
+## Juniper SSG / Netscreen (ScreenOS)
 
 ### Source Support
 
