@@ -14,18 +14,19 @@ This is the structure that should be used when developing modules. Not all of th
           "ipv4_config": [  
             {  
               "ip_address": "",  
-              "mask": "",  
+              "mask": "",  # full IPv4 dot decimal mask notation  
+              "type": "primary/secondary",  
             }  
           ],  
           "ipv6_config": [  
             {  
               "ip_address": "",  
-              "mask": "",  
+              "mask": "",  # IPv6 CIDR notation  
             }  
           ],  
           "mtu": "",  
           "physical_interfaces": [],  
-          "type": "",  
+          "type": "interface/subinterface/switch/vlan/loopback/vpn/sslvpn/gre/vxlan",  
           "vlan_id": "",  
           "vlan_name": ""  
         }  
