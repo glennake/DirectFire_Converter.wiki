@@ -116,7 +116,7 @@ This is the structure that should be used when developing modules. Not all of th
           "protocols": ["6", "17"], # ANY: 0, ICMP: 1, TCP: 6, UDP: 17  
           "src_ports": ["1-65535"],  
           "timeout": "",  
-          "type": "service/range"  
+          "type": "service/range/v2"  
         }  
       },  
       "service_groups": {  
