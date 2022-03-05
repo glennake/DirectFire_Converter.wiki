@@ -69,8 +69,10 @@ None
 
 * Host Name
 * Domain Name
-* Interfaces (partial)
+* Interfaces
 * Zones
+* Network Objects
+* Network Groups
 
 ### Destination Support
 
