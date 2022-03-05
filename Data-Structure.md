@@ -49,8 +49,8 @@ This is the structure that should be used when developing modules. Not all of th
           "interface": "",  
           "mask": "",  
           "network": "",  
-          "source": [],  
-          "type": "",  
+          "source": [],  # only needed if policy route  
+          "type": "static/policy",  
         }  
       ],  
       "routes6": [  
@@ -63,8 +63,8 @@ This is the structure that should be used when developing modules. Not all of th
           "interface": "",  
           "mask": "",  
           "network": "",  
-          "source": [],  
-          "type": ""  
+          "source": [],  # only needed if policy route  
+          "type": "static/policy"  
         }  
       ],  
       "network_objects": {  
