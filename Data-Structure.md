@@ -77,7 +77,7 @@ This is the structure that should be used when developing modules. Not all of th
           "interface": ""  
           "mask": "",  
           "network": "",  
-          "type": "host/network/range/fqdn",  
+          "type": "host/network/range/fqdn/any",  
         }  
       },  
       "network6_objects": {  
@@ -90,7 +90,7 @@ This is the structure that should be used when developing modules. Not all of th
           "interface": ""  
           "mask": "",  
           "network": "",  
-          "type": "host/network/range/fqdn",  
+          "type": "host/network/range/fqdn/any",  
         }  
       },  
       "network_groups": {  
